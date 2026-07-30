@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Surpresa ❤️</title>
+
+
+    <link rel="stylesheet" href="../css/surpresa.css">
+</head>
+<body>
+
+<div class="surpresa-container">
+
+    <h1>Para Minha Júlia ❤️</h1>
+
+    <div class="polaroid">
+        <img src="../assets/maria.png.png" alt="Nossa Foto">
+    </div>
+
+    <p class="texto">
+        Desde que você entrou na minha vida, tudo ficou mais bonito.
+        Obrigado por cada sorriso, e por transformar os
+        meus dias os melhores possíveis.
+        <br><br>
+        Você é o meu lugar favorito no mundo.
+        <br><br>
+        Minha pequena ❤️
+    </p>
+
+</div>
+
+<script src="../js/surpresa.js"),></script>
+
+</body>
+</html>

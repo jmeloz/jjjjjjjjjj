@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onde tudo começou ❤️</title>
+
+    <link rel="stylesheet" href="../css/tempo.css">
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+    <h1>Onde eu criei coragem de puxar assunto!! ❤️</h1>
+
+    <div class="phone">
+
+        <img id="print" src="../assets/print2.jpeg" alt="Primeira conversa">
+        
+    </div>
+
+    <p id="message"></p>
+
+</div>
+
+<script src="../js/tempo.js"></script>
+
+</body>
+</html>
